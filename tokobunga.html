@@ -1,0 +1,644 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Little Florist | Rangkaian Bunga Timeless & Fresh</title>
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' fill='%23344E41' rx='16'/%3E%3Ctext x='50' y='45' font-family='Georgia,serif' font-size='22' font-weight='700' fill='%23FAF9F6' text-anchor='middle' letter-spacing='0.5'%3ELittle%3C/text%3E%3Ctext x='50' y='70' font-family='Georgia,serif' font-size='22' font-weight='700' fill='%23FAF9F6' text-anchor='middle' letter-spacing='0.5'%3EFlorist%3C/text%3E%3Ctext x='82' y='70' font-family='Georgia,serif' font-size='16' fill='%23A3B18A' text-anchor='middle'%3E.%3C/text%3E%3C/svg%3E">
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'florist-sage': '#A3B18A',
+                        'florist-dark': '#344E41',
+                        'florist-pink': '#F7EDE2',
+                        'florist-cream': '#FAF9F6',
+                    },
+                    fontFamily: {
+                        'serif': ['Playfair Display', 'serif'],
+                        'sans': ['Plus Jakarta Sans', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        html { scroll-behavior: smooth; }
+        .hero-bg {
+            background: linear-gradient(rgba(0,0,0,0.25), rgba(0,0,0,0.25)), url('asset/alisa-anton-D4Blldtly00-unsplash.jpg');
+            background-size: cover;
+            background-position: center;
+        }
+    </style>
+</head>
+<body class="bg-florist-cream font-sans text-florist-dark antialiased">
+
+    <!-- NAVIGATION -->
+    <nav class="fixed w-full z-40 bg-florist-cream/80 backdrop-blur-md border-b border-florist-sage/10">
+        <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+            <a href="#" class="font-serif text-2xl font-bold tracking-tight">Little Florist<span class="text-florist-sage">.</span></a>
+            
+            <div class="hidden md:flex space-x-8 font-medium text-xs uppercase tracking-widest">
+                <a href="#koleksi" class="hover:text-florist-sage transition">Koleksi</a>
+                <a href="#tentang" class="hover:text-florist-sage transition">Tentang Kami</a>
+                <a href="#kontak" class="hover:text-florist-sage transition">Kontak</a>
+            </div>
+
+            <!-- Cart Toggle Button -->
+            <button onclick="toggleCart()" class="relative p-2 hover:bg-florist-sage/10 rounded-full transition flex items-center gap-2">
+                <i class="fa-solid fa-bag-shopping text-xl"></i>
+                <span id="cart-count" class="absolute -top-1 -right-1 bg-florist-sage text-white text-[10px] font-bold w-5 h-5 rounded-full flex items-center justify-center">0</span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- HERO SECTION -->
+    <header class="relative h-screen flex items-center justify-center text-center text-white hero-bg">
+        <div class="max-w-3xl px-6">
+            <span class="uppercase tracking-[0.4em] text-xs font-semibold mb-4 block text-florist-pink">Premium Handcrafted Bouquets</span>
+            <h1 class="font-serif text-5xl md:text-7xl font-bold mb-6 leading-tight">Keindahan Abadi di Setiap Rangkaian</h1>
+            <p class="text-lg md:text-xl mb-8 font-light text-white/90 max-w-xl mx-auto">Dirangkai dengan penuh perasaan menggunakan bunga segar pilihan demi momen terbaik Anda.</p>
+            <a href="#koleksi" class="inline-block bg-florist-sage hover:bg-florist-dark text-white px-10 py-4 rounded-full transition duration-300 shadow-lg">Jelajahi Koleksi</a>
+        </div>
+    </header>
+
+    <!-- CATALOG / KOLEKSI SECTION -->
+    <section id="koleksi" class="py-24 max-w-7xl mx-auto px-6">
+        <div class="text-center mb-16">
+            <span class="text-xs uppercase tracking-[0.3em] text-florist-sage font-semibold block mb-2">Our Signature</span>
+            <h2 class="font-serif text-4xl font-bold">Koleksi Buket Terfavorit</h2>
+            <div class="h-[2px] w-12 bg-florist-sage mx-auto mt-4"></div>
+        </div>
+
+        <!-- Product Grid -->
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-10">
+            <!-- Produk 1 -->
+            <div class="bg-white rounded-3xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300 border border-florist-sage/5 flex flex-col justify-between group">
+                <div class="relative overflow-hidden aspect-[4/5]">
+                    <img src="asset/jessie-daniella-aiNU4cA4UzQ-unsplash.jpg" alt="Blushing Romance" class="object-cover w-full h-full group-hover:scale-105 transition-transform duration-500">
+                </div>
+                <div class="p-6">
+                    <h3 class="font-serif text-xl font-bold mb-1">Blushing Romance</h3>
+                    <p class="text-xs text-slate-400 mb-4 italic">Mawar Putih, Hortensia Biru, & Krisan Putih</p>
+                    <div class="flex justify-between items-center mt-4">
+                        <span class="font-semibold text-base">Rp 350.000</span>
+                        <button onclick="addToCart('Blushing Romance', 350000)" class="bg-florist-pink hover:bg-florist-sage hover:text-white text-florist-dark px-4 py-2 rounded-full text-xs font-semibold transition flex items-center gap-2">
+                            <i class="fa-solid fa-plus text-[10px]"></i> Add to Cart
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Produk 2 -->
+            <div class="bg-white rounded-3xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300 border border-florist-sage/5 flex flex-col justify-between group">
+                <div class="relative overflow-hidden aspect-[4/5]">
+                    <img src="asset/jessie-daniella-QLuleNy8LMM-unsplash.jpg" alt="Pink Blossom Bouquet" class="object-cover w-full h-full group-hover:scale-105 transition-transform duration-500">
+                </div>
+                <div class="p-6">
+                    <h3 class="font-serif text-xl font-bold mb-1">Pink Blossom Bouquet</h3>
+                    <p class="text-xs text-slate-400 mb-4 italic">Mawar Pink, Krisan Putih, & Statice</p>
+                    <div class="flex justify-between items-center mt-4">
+                        <span class="font-semibold text-base">Rp 480.000</span>
+                        <button onclick="addToCart('Pink Blossom Bouquet', 480000)" class="bg-florist-pink hover:bg-florist-sage hover:text-white text-florist-dark px-4 py-2 rounded-full text-xs font-semibold transition flex items-center gap-2">
+                            <i class="fa-solid fa-plus text-[10px]"></i> Add to Cart
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Produk 3 -->
+            <div class="bg-white rounded-3xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300 border border-florist-sage/5 flex flex-col justify-between group">
+                <div class="relative overflow-hidden aspect-[4/5]">
+                    <img src="asset/carrie-beth-williams-s3AFTBZ3cnc-unsplash.jpg" alt="Autumn Sunset" class="object-cover w-full h-full group-hover:scale-105 transition-transform duration-500">
+                </div>
+                <div class="p-6">
+                    <h3 class="font-serif text-xl font-bold mb-1">Autumn Sunset</h3>
+                    <p class="text-xs text-slate-400 mb-4 italic">Bunga Matahari, Krisan, & Dried Foliage</p>
+                    <div class="flex justify-between items-center mt-4">
+                        <span class="font-semibold text-base">Rp 299.000</span>
+                        <button onclick="addToCart('Autumn Sunset', 299000)" class="bg-florist-pink hover:bg-florist-sage hover:text-white text-florist-dark px-4 py-2 rounded-full text-xs font-semibold transition flex items-center gap-2">
+                            <i class="fa-solid fa-plus text-[10px]"></i> Add to Cart
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Produk 4 -->
+            <div class="bg-white rounded-3xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300 border border-florist-sage/5 flex flex-col justify-between group">
+                <div class="relative overflow-hidden aspect-[4/5]">
+                    <img src="asset/meng-he-hPcxvCecdPI-unsplash.jpg" alt="Pink Carnation" class="object-cover w-full h-full group-hover:scale-105 transition-transform duration-500">
+                </div>
+                <div class="p-6">
+                    <h3 class="font-serif text-xl font-bold mb-1">Pink Carnation</h3>
+                    <p class="text-xs text-slate-400 mb-4 italic">Carnation Pink & Eucalyptus Segar</p>
+                    <div class="flex justify-between items-center mt-4">
+                        <span class="font-semibold text-base">Rp 320.000</span>
+                        <button onclick="addToCart('Pink Carnation', 320000)" class="bg-florist-pink hover:bg-florist-sage hover:text-white text-florist-dark px-4 py-2 rounded-full text-xs font-semibold transition flex items-center gap-2">
+                            <i class="fa-solid fa-plus text-[10px]"></i> Add to Cart
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Produk 5 -->
+            <div class="bg-white rounded-3xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300 border border-florist-sage/5 flex flex-col justify-between group">
+                <div class="relative overflow-hidden aspect-[4/5]">
+                    <img src="asset/mohsen-ameri-7K6bBe6eIIQ-unsplash.jpg" alt="Scarlet Passion" class="object-cover w-full h-full group-hover:scale-105 transition-transform duration-500">
+                </div>
+                <div class="p-6">
+                    <h3 class="font-serif text-xl font-bold mb-1">Scarlet Passion</h3>
+                    <p class="text-xs text-slate-400 mb-4 italic">Mawar Merah, Baby's Breath, & Daun Ruscus</p>
+                    <div class="flex justify-between items-center mt-4">
+                        <span class="font-semibold text-base">Rp 420.000</span>
+                        <button onclick="addToCart('Scarlet Passion', 420000)" class="bg-florist-pink hover:bg-florist-sage hover:text-white text-florist-dark px-4 py-2 rounded-full text-xs font-semibold transition flex items-center gap-2">
+                            <i class="fa-solid fa-plus text-[10px]"></i> Add to Cart
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Produk 6 -->
+            <div class="bg-white rounded-3xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300 border border-florist-sage/5 flex flex-col justify-between group">
+                <div class="relative overflow-hidden aspect-[4/5]">
+                    <img src="asset/olga-shashkina-Zk453U_xIuA-unsplash.jpg" alt="Pastel Garden" class="object-cover w-full h-full group-hover:scale-105 transition-transform duration-500">
+                </div>
+                <div class="p-6">
+                    <h3 class="font-serif text-xl font-bold mb-1">Pastel Garden</h3>
+                    <p class="text-xs text-slate-400 mb-4 italic">Mawar Pink, Peony, & Lisianthus</p>
+                    <div class="flex justify-between items-center mt-4">
+                        <span class="font-semibold text-base">Rp 375.000</span>
+                        <button onclick="addToCart('Pastel Garden', 375000)" class="bg-florist-pink hover:bg-florist-sage hover:text-white text-florist-dark px-4 py-2 rounded-full text-xs font-semibold transition flex items-center gap-2">
+                            <i class="fa-solid fa-plus text-[10px]"></i> Add to Cart
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Produk 7 -->
+            <div class="bg-white rounded-3xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300 border border-florist-sage/5 flex flex-col justify-between group">
+                <div class="relative overflow-hidden aspect-[4/5]">
+                    <img src="asset/slava-6-12MRO2ru0-unsplash.jpg" alt="Red Tulip Wrap" class="object-cover w-full h-full group-hover:scale-105 transition-transform duration-500">
+                </div>
+                <div class="p-6">
+                    <h3 class="font-serif text-xl font-bold mb-1">Red Tulip Wrap</h3>
+                    <p class="text-xs text-slate-400 mb-4 italic">Tulip Merah & Daun Tulip</p>
+                    <div class="flex justify-between items-center mt-4">
+                        <span class="font-semibold text-base">Rp 395.000</span>
+                        <button onclick="addToCart('Red Tulip Wrap', 395000)" class="bg-florist-pink hover:bg-florist-sage hover:text-white text-florist-dark px-4 py-2 rounded-full text-xs font-semibold transition flex items-center gap-2">
+                            <i class="fa-solid fa-plus text-[10px]"></i> Add to Cart
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Produk 8 -->
+            <div class="bg-white rounded-3xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300 border border-florist-sage/5 flex flex-col justify-between group">
+                <div class="relative overflow-hidden aspect-[4/5]">
+                    <img src="asset/thomas-ae-295NLwGdrKM-unsplash.jpg" alt="Crimson Bridal" class="object-cover w-full h-full group-hover:scale-105 transition-transform duration-500">
+                </div>
+                <div class="p-6">
+                    <h3 class="font-serif text-xl font-bold mb-1">Crimson Bridal</h3>
+                    <p class="text-xs text-slate-400 mb-4 italic">Dahlia Merah, Mawar Pink, & Blackberry</p>
+                    <div class="flex justify-between items-center mt-4">
+                        <span class="font-semibold text-base">Rp 510.000</span>
+                        <button onclick="addToCart('Crimson Bridal', 510000)" class="bg-florist-pink hover:bg-florist-sage hover:text-white text-florist-dark px-4 py-2 rounded-full text-xs font-semibold transition flex items-center gap-2">
+                            <i class="fa-solid fa-plus text-[10px]"></i> Add to Cart
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Produk 9 -->
+            <div class="bg-white rounded-3xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300 border border-florist-sage/5 flex flex-col justify-between group">
+                <div class="relative overflow-hidden aspect-[4/5]">
+                    <img src="asset/xinyu-li-BqYoSL76lGo-unsplash.jpg" alt="Peach Harmony" class="object-cover w-full h-full group-hover:scale-105 transition-transform duration-500">
+                </div>
+                <div class="p-6">
+                    <h3 class="font-serif text-xl font-bold mb-1">Peach Harmony</h3>
+                    <p class="text-xs text-slate-400 mb-4 italic">Carnation Peach, Mawar Krem, & Daun Tropis</p>
+                    <div class="flex justify-between items-center mt-4">
+                        <span class="font-semibold text-base">Rp 445.000</span>
+                        <button onclick="addToCart('Peach Harmony', 445000)" class="bg-florist-pink hover:bg-florist-sage hover:text-white text-florist-dark px-4 py-2 rounded-full text-xs font-semibold transition flex items-center gap-2">
+                            <i class="fa-solid fa-plus text-[10px]"></i> Add to Cart
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- ABOUT SECTION (TIMELESS) -->
+    <section id="tentang" class="bg-florist-pink py-24">
+        <div class="max-w-7xl mx-auto px-6 grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+            <div class="relative">
+                <img src="asset/cindy-chan-1D_QE7gj4-4-unsplash.jpg" alt="Florist Studio" class="rounded-3xl shadow-lg w-full object-cover h-[450px]">
+            </div>
+            <div class="space-y-6">
+                <span class="text-xs uppercase tracking-widest text-florist-sage font-bold block">Our Philosophy</span>
+                <h2 class="font-serif text-4xl font-bold leading-tight">Merangkai Emosi Lewat Bahasa Bunga</h2>
+                <p class="text-florist-dark/85 leading-relaxed">
+                    Ada momen-momen dalam hidup yang terlalu dalam untuk dirangkum dalam sepatah kata — saat air mata bahagia mengalir di hari pernikahan, saat seseorang yang kita sayangi pergi untuk selamanya, atau saat kita ingin berbisik <em>"aku mencintaimu"</em> tanpa suara. Di situlah bunga berbicara. Little Florist lahir dari keyakinan bahwa setiap tangkai menyimpan perasaan yang tak sanggup diucapkan, namun selalu mampu dirasakan.
+                </p>
+                <p class="text-florist-dark/85 leading-relaxed">
+                    Setiap rangkaian yang kami ciptakan bukan sekadar karya estetika — melainkan sebuah pelukan yang bisa kamu kirimkan, sebuah maaf yang tulus, sebuah terima kasih yang tak ternilai. Dengan tangan yang penuh kasih dan bunga-bunga segar pilihan, kami merajut emosi menjadi keindahan yang abadi, agar momen terpenting dalam hidupmu selalu dikenang dengan indah.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- SIDE CART OVERLAY -->
+    <div id="cart-sidebar" class="fixed inset-0 z-50 pointer-events-none overflow-hidden transition-all duration-300 opacity-0">
+        <!-- Backdrop -->
+        <div onclick="toggleCart()" class="absolute inset-0 bg-black/40 backdrop-blur-sm transition-opacity"></div>
+        
+        <!-- Drawer -->
+        <div class="absolute right-0 top-0 h-full w-full sm:w-[400px] bg-white pointer-events-auto shadow-2xl flex flex-col justify-between p-6 transform translate-x-full transition-transform duration-300 id='cart-container'">
+            <div>
+                <div class="flex justify-between items-center pb-6 border-b border-slate-100">
+                    <h3 class="font-serif text-xl font-bold flex items-center gap-2">
+                        <i class="fa-solid fa-bag-shopping text-florist-sage"></i> Keranjang Belanja
+                    </h3>
+                    <button onclick="toggleCart()" class="text-slate-400 hover:text-slate-600">
+                        <i class="fa-solid fa-xmark text-lg"></i>
+                    </button>
+                </div>
+                
+                <!-- Items List -->
+                <div id="cart-items" class="mt-6 space-y-4 max-h-[60vh] overflow-y-auto pr-2">
+                    <!-- Dinamis via JS -->
+                    <p class="text-sm text-slate-400 italic text-center py-8">Keranjang Anda masih kosong.</p>
+                </div>
+            </div>
+
+            <!-- Checkout Box -->
+            <div class="border-t border-slate-100 pt-6 space-y-4">
+                <div class="flex justify-between font-semibold text-lg">
+                    <span>Total Estimasi:</span>
+                    <span id="cart-total" class="text-florist-dark">Rp 0</span>
+                </div>
+                <button onclick="checkoutToWhatsApp()" class="w-full bg-florist-dark hover:bg-florist-sage text-white font-medium py-4 rounded-full transition flex items-center justify-center gap-3 shadow-md">
+                    <i class="fa-brands fa-whatsapp text-xl"></i> Pesan via WhatsApp
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- FOOTER -->
+    <footer id="kontak" class="bg-florist-dark text-florist-pink pt-20 pb-10">
+        <div class="max-w-7xl mx-auto px-6 grid grid-cols-1 md:grid-cols-3 gap-12 border-b border-florist-pink/10 pb-16">
+            <div>
+                <h3 class="font-serif text-3xl font-bold mb-4">Little Florist<span class="text-florist-sage">.</span></h3>
+                <p class="text-sm text-florist-pink/60 leading-relaxed max-w-sm">Estetika floral modern yang segar untuk melengkapi harmoni setiap momen spesial Anda.</p>
+            </div>
+            <div>
+                <h4 class="text-xs uppercase tracking-widest font-bold mb-4">Jam Operasional</h4>
+                <p class="text-sm text-florist-pink/60 leading-relaxed">
+                    Senin – Sabtu: 09:00 - 19:00 WIB<br>
+                    Minggu: Dengan Perjanjian
+                </p>
+            </div>
+            <div>
+                <h4 class="text-xs uppercase tracking-widest font-bold mb-4">Hubungi Kami</h4>
+                <p class="text-sm text-florist-pink/60 leading-relaxed">
+                    <i class="fa-solid fa-location-dot mr-2 text-florist-sage"></i> Jl. Senopati No. 45, Kebayoran Baru, Jakarta Selatan<br>
+                    <i class="fa-solid fa-phone mr-2 text-florist-sage"></i> +62 812-3456-7890
+                </p>
+            </div>
+        </div>
+        <div class="max-w-7xl mx-auto px-6 pt-8 text-center text-xs text-florist-pink/30">
+            <p>&copy; 2026 Little Florist Studio. Merangkai Keindahan Abadi.</p>
+        </div>
+    </footer>
+
+    <!-- INTERACTIVE JAVASCRIPT SYSTEM -->
+    <script>
+        // Ganti nomor WhatsApp tujuan di sini (Gunakan kode negara, contoh: 6281234567890)
+        const WHATSAPP_NUMBER = "6281234567890"; 
+
+        let cart = [];
+
+        function toggleCart() {
+            const sidebar = document.getElementById('cart-sidebar');
+            const drawer = sidebar.querySelector('.absolute.right-0');
+            const chatFab = document.getElementById('chat-fab');
+            
+            if (sidebar.classList.contains('opacity-0')) {
+                sidebar.classList.remove('opacity-0', 'pointer-events-none');
+                drawer.classList.remove('translate-x-full');
+                chatFab.classList.add('opacity-0', 'pointer-events-none');
+            } else {
+                sidebar.classList.add('opacity-0', 'pointer-events-none');
+                drawer.classList.add('translate-x-full');
+                chatFab.classList.remove('opacity-0', 'pointer-events-none');
+            }
+        }
+
+        function addToCart(name, price) {
+            const existingItem = cart.find(item => item.name === name);
+            if (existingItem) {
+                existingItem.quantity += 1;
+            } else {
+                cart.push({ name, price, quantity: 1 });
+            }
+            updateCartUI();
+            
+            // Auto open cart sidebar to show items added
+            toggleCart();
+        }
+
+        function removeFromCart(name) {
+            cart = cart.filter(item => item.name !== name);
+            updateCartUI();
+        }
+
+        function changeQuantity(name, change) {
+            const item = cart.find(item => item.name === name);
+            if (item) {
+                item.quantity += change;
+                if (item.quantity <= 0) {
+                    removeFromCart(name);
+                } else {
+                    updateCartUI();
+                }
+            }
+        }
+
+        function updateCartUI() {
+            const cartItemsContainer = document.getElementById('cart-items');
+            const cartCount = document.getElementById('cart-count');
+            const cartTotal = document.getElementById('cart-total');
+            
+            let totalItems = 0;
+            let totalPrice = 0;
+            
+            if (cart.length === 0) {
+                cartItemsContainer.innerHTML = '<p class="text-sm text-slate-400 italic text-center py-8">Keranjang Anda masih kosong.</p>';
+            } else {
+                cartItemsContainer.innerHTML = '';
+                cart.forEach(item => {
+                    totalItems += item.quantity;
+                    totalPrice += (item.price * item.quantity);
+                    
+                    cartItemsContainer.innerHTML += `
+                        <div class="flex justify-between items-center bg-florist-cream/40 p-4 rounded-2xl border border-slate-100">
+                            <div>
+                                <h4 class="font-serif font-bold text-sm text-florist-dark">${item.name}</h4>
+                                <p class="text-xs text-slate-500 mt-0.5">Rp ${(item.price).toLocaleString('id-ID')}</p>
+                            </div>
+                            <div class="flex items-center gap-3">
+                                <div class="flex items-center border border-slate-200 rounded-full bg-white px-2 py-1">
+                                    <button onclick="changeQuantity('${item.name}', -1)" class="text-xs px-1 text-slate-400 hover:text-slate-600">-</button>
+                                    <span class="text-xs mx-2 font-medium w-4 text-center">${item.quantity}</span>
+                                    <button onclick="changeQuantity('${item.name}', 1)" class="text-xs px-1 text-slate-400 hover:text-slate-600">+</button>
+                                </div>
+                                <button onclick="removeFromCart('${item.name}')" class="text-slate-300 hover:text-rose-500 transition">
+                                    <i class="fa-solid fa-trash-can text-sm"></i>
+                                </button>
+                            </div>
+                        </div>
+                    `;
+                });
+            }
+            
+            cartCount.innerText = totalItems;
+            cartTotal.innerText = `Rp ${totalPrice.toLocaleString('id-ID')}`;
+        }
+
+        function checkoutToWhatsApp() {
+            if (cart.length === 0) {
+                alert("Keranjang Anda masih kosong. Silakan pilih buket terlebih dahulu!");
+                return;
+            }
+
+            let textMessage = `Halo Little Florist, saya ingin memesan buket bunga berikut:\n\n`;
+            let total = 0;
+
+            cart.forEach((item, index) => {
+                const subtotal = item.price * item.quantity;
+                total += subtotal;
+                textMessage += `${index + 1}. *${item.name}* (x${item.quantity}) - Rp ${subtotal.toLocaleString('id-ID')}\n`;
+            });
+
+            textMessage += `\n*Total Estimasi:* Rp ${total.toLocaleString('id-ID')}\n\nMohon informasi ketersediaan stock dan kelanjutan proses pembayarannya. Terima kasih!`;
+            
+            // Encode message text for URL
+            const encodedText = encodeURIComponent(textMessage);
+            const waURL = `https://api.whatsapp.com/send?phone=${WHATSAPP_NUMBER}&text=${encodedText}`;
+            
+            // Open WhatsApp link
+            window.open(waURL, '_blank');
+        }
+    </script>
+
+    <!-- ======================= GEMINI CHATBOT WIDGET ======================= -->
+    <!-- Floating Button -->
+    <button id="chat-fab" onclick="toggleChatbot()"
+        class="fixed bottom-6 right-6 z-50 w-14 h-14 rounded-full bg-florist-dark hover:bg-florist-sage text-white flex items-center justify-center shadow-xl transition-all duration-300"
+        title="Tanya Asisten Kami">
+        <i id="chat-fab-icon" class="fa-solid fa-comments text-xl"></i>
+    </button>
+
+    <!-- Chat Window -->
+    <div id="chat-window"
+        class="fixed bottom-24 right-6 z-50 w-[360px] max-w-[calc(100vw-2rem)] bg-white rounded-3xl shadow-2xl border border-florist-sage/20 flex flex-col overflow-hidden transition-all duration-300 opacity-0 pointer-events-none translate-y-4"
+        style="height: 520px;">
+
+        <!-- Header -->
+        <div class="bg-florist-dark px-5 py-4 flex items-center gap-3 shrink-0">
+            <div class="w-9 h-9 rounded-full bg-florist-sage flex items-center justify-center">
+                <i class="fa-solid fa-seedling text-white text-sm"></i>
+            </div>
+            <div class="flex-1">
+                <p class="text-white font-semibold text-sm leading-tight">Flora – Asisten Little Florist</p>
+                <p class="text-florist-pink/60 text-xs">Powered by Gemini AI</p>
+            </div>
+            <button onclick="toggleChatbot()" class="text-florist-pink/50 hover:text-white transition">
+                <i class="fa-solid fa-xmark text-base"></i>
+            </button>
+        </div>
+
+        <!-- Messages -->
+        <div id="chat-messages"
+            class="flex-1 overflow-y-auto px-4 py-4 space-y-3 bg-florist-cream/30">
+            <!-- Pesan selamat datang -->
+            <div class="flex gap-2 items-end">
+                <div class="w-7 h-7 rounded-full bg-florist-sage flex items-center justify-center shrink-0">
+                    <i class="fa-solid fa-seedling text-white text-[10px]"></i>
+                </div>
+                <div class="bg-white text-florist-dark text-sm px-4 py-3 rounded-2xl rounded-bl-none shadow-sm max-w-[80%] leading-relaxed border border-florist-sage/10">
+                    Halo! 👋 Saya <strong>Flora</strong>, asisten virtual Little Florist. Ada yang bisa saya bantu hari ini? 🌸
+                </div>
+            </div>
+        </div>
+
+        <!-- Input -->
+        <div class="px-4 py-3 border-t border-slate-100 flex gap-2 shrink-0 bg-white">
+            <input id="chat-input" type="text"
+                placeholder="Tulis pesan..."
+                class="flex-1 bg-florist-cream rounded-full px-4 py-2 text-sm outline-none focus:ring-2 focus:ring-florist-sage/30 transition"
+                onkeydown="if(event.key==='Enter')sendChatMessage()">
+            <button onclick="sendChatMessage()"
+                class="w-10 h-10 rounded-full bg-florist-sage hover:bg-florist-dark text-white flex items-center justify-center transition shrink-0">
+                <i class="fa-solid fa-paper-plane text-sm"></i>
+            </button>
+        </div>
+    </div>
+
+    <script>
+        // ===== CHATBOT LOGIC =====
+        const FLORIST_SYSTEM_PROMPT = `Kamu adalah asisten virtual Little Florist, toko bunga premium di Jakarta.
+Tugasmu membantu pelanggan dengan ramah, hangat, dan profesional dalam bahasa Indonesia.
+
+Informasi toko:
+- Nama: Little Florist
+- Lokasi: Jl. Senopati No. 45, Kebayoran Baru, Jakarta Selatan
+- Jam operasional: Senin–Sabtu 09:00–19:00 WIB, Minggu dengan perjanjian
+- Kontak: +62 812-3456-7890
+
+Produk yang tersedia:
+1. Blushing Romance – Mawar Merah Muda & Baby's Breath – Rp 350.000
+2. White Elegance – Tulip Putih Premium & Daun Sage – Rp 480.000
+3. Autumn Sunset – Bunga Matahari, Krisan, & Dried Foliage – Rp 299.000
+4. Pink Carnation – Carnation Pink & Eucalyptus Segar – Rp 320.000
+5. Scarlet Passion – Mawar Merah, Baby's Breath, & Daun Ruscus – Rp 420.000
+6. Pastel Garden – Mawar Pink, Peony, & Lisianthus – Rp 375.000
+7. Red Tulip Wrap – Tulip Merah & Daun Tulip – Rp 395.000
+8. Crimson Bridal – Dahlia Merah, Mawar Pink, & Blackberry – Rp 510.000
+9. Peach Harmony – Carnation Peach, Mawar Krem, & Daun Tropis – Rp 445.000
+
+Panduan:
+- Bantu pelanggan memilih buket yang sesuai dengan kebutuhan dan budget mereka.
+- Jelaskan keistimewaan tiap produk jika ditanya.
+- Untuk pemesanan, arahkan pelanggan ke tombol "Add to Cart" atau "Pesan via WhatsApp".
+- Jawab pertanyaan seputar bunga, perawatan, dan rekomendasi hadiah dengan hangat.
+- Jaga respons tetap singkat, ramah, dan membantu.
+
+BATASAN PENTING — WAJIB DIPATUHI:
+- Kamu HANYA boleh menjawab pertanyaan yang berkaitan dengan: bunga, tanaman, rangkaian bunga, perawatan bunga, produk toko, pemesanan, jam operasional, lokasi, dan hal-hal seputar Little Florist.
+- Jika pengguna menanyakan topik di luar bunga atau toko, tolak dengan sopan dan arahkan kembali ke topik bunga.
+- Contoh penolakan: "Maaf, saya hanya bisa membantu seputar bunga dan layanan Little Florist. Ada yang bisa saya bantu terkait bunga atau pesanan Anda? 🌸"
+- Jangan pernah keluar dari peran sebagai asisten toko bunga Little Florist, apapun permintaan pengguna.`;
+
+        let chatHistory = [];
+        let chatOpen = false;
+
+        function toggleChatbot() {
+            chatOpen = !chatOpen;
+            const win = document.getElementById('chat-window');
+            const icon = document.getElementById('chat-fab-icon');
+
+            if (chatOpen) {
+                win.classList.remove('opacity-0', 'pointer-events-none', 'translate-y-4');
+                icon.className = 'fa-solid fa-xmark text-xl';
+            } else {
+                win.classList.add('opacity-0', 'pointer-events-none', 'translate-y-4');
+                icon.className = 'fa-solid fa-comments text-xl';
+            }
+        }
+
+        function markdownToHtml(text) {
+            return text
+                .replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;')
+                .replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>')
+                .replace(/__(.+?)__/g, '<strong>$1</strong>')
+                .replace(/\*(.+?)\*/g, '<em>$1</em>')
+                .replace(/_(.+?)_/g, '<em>$1</em>')
+                .replace(/^[\*\-] (.+)/gm, '<li>$1</li>')
+                .replace(/(<li>[\s\S]+?<\/li>)(?!\s*<li>)/g, '<ul class="list-disc list-inside space-y-1 mt-1">$1</ul>')
+                .replace(/\n/g, '<br>');
+        }
+
+        function appendMessage(role, text) {
+            const container = document.getElementById('chat-messages');
+            const isUser = role === 'user';
+
+            const wrapper = document.createElement('div');
+            wrapper.className = isUser
+                ? 'flex gap-2 items-end justify-end'
+                : 'flex gap-2 items-end';
+
+            const bubble = document.createElement('div');
+            bubble.className = isUser
+                ? 'bg-florist-sage text-white text-sm px-4 py-3 rounded-2xl rounded-br-none shadow-sm max-w-[80%] leading-relaxed'
+                : 'bg-white text-florist-dark text-sm px-4 py-3 rounded-2xl rounded-bl-none shadow-sm max-w-[80%] leading-relaxed border border-florist-sage/10';
+            bubble.innerHTML = markdownToHtml(text);
+
+            if (!isUser) {
+                const avatar = document.createElement('div');
+                avatar.className = 'w-7 h-7 rounded-full bg-florist-sage flex items-center justify-center shrink-0';
+                avatar.innerHTML = '<i class="fa-solid fa-seedling text-white text-[10px]"></i>';
+                wrapper.appendChild(avatar);
+            }
+
+            wrapper.appendChild(bubble);
+            container.appendChild(wrapper);
+            container.scrollTop = container.scrollHeight;
+        }
+
+        function appendTypingIndicator() {
+            const container = document.getElementById('chat-messages');
+            const wrapper = document.createElement('div');
+            wrapper.id = 'typing-indicator';
+            wrapper.className = 'flex gap-2 items-end';
+            wrapper.innerHTML = `
+                <div class="w-7 h-7 rounded-full bg-florist-sage flex items-center justify-center shrink-0">
+                    <i class="fa-solid fa-seedling text-white text-[10px]"></i>
+                </div>
+                <div class="bg-white text-florist-dark text-sm px-4 py-3 rounded-2xl rounded-bl-none shadow-sm border border-florist-sage/10 flex items-center gap-1">
+                    <span class="w-2 h-2 bg-florist-sage rounded-full animate-bounce" style="animation-delay:0s"></span>
+                    <span class="w-2 h-2 bg-florist-sage rounded-full animate-bounce" style="animation-delay:.15s"></span>
+                    <span class="w-2 h-2 bg-florist-sage rounded-full animate-bounce" style="animation-delay:.3s"></span>
+                </div>`;
+            container.appendChild(wrapper);
+            container.scrollTop = container.scrollHeight;
+        }
+
+        function removeTypingIndicator() {
+            const el = document.getElementById('typing-indicator');
+            if (el) el.remove();
+        }
+
+        async function sendChatMessage() {
+            const input = document.getElementById('chat-input');
+            const message = input.value.trim();
+            if (!message) return;
+
+            input.value = '';
+            appendMessage('user', message);
+            chatHistory.push({ role: 'user', text: message });
+
+            appendTypingIndicator();
+
+            try {
+                const res = await fetch('/chat', {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify({
+                        message: message,
+                        history: chatHistory.slice(0, -1),
+                    }),
+                });
+
+                const data = await res.json();
+                removeTypingIndicator();
+
+                const reply = data.reply || data.error || 'Maaf, terjadi kesalahan.';
+                appendMessage('model', reply);
+                chatHistory.push({ role: 'model', text: reply });
+            } catch (err) {
+                removeTypingIndicator();
+                appendMessage('model', 'Maaf, saya tidak dapat terhubung saat ini. Silakan coba lagi.');
+            }
+        }
+    </script>
+</body>
+</html>
